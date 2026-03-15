@@ -16,3 +16,24 @@ total_employees → result का column नाम
 
 👉 यह query employees table में कुल कितने employees हैं बताती है।
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/c16b90bc-3014-4955-9fa8-705738b5928f" />
+
+# 2. Get the average salary of all employees.
+
+SQL Query
+
+SELECT AVG(salary) AS average_salary FROM employees;
+
+SQL में सभी employees की average salary निकालने के लिए AVG() function का उपयोग किया जाता है।
+
+AVG() → किसी column का average (औसत) निकालता है
+
+salary → salary वाला column
+
+employees → table का नाम
+
+average_salary → result column का नाम only for Display not a Table & structure 
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0e52fdf7-502a-4406-a3e1-f3c1c0ea8dc3" />
+
+
+
