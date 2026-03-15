@@ -2,9 +2,11 @@
 
 # 1. Count the total number of employees.
 
-SQL में employees की कुल संख्या (total employees) निकालने के लिए COUNT() function का उपयोग किया जाता है।
+सभी employees की कुल संख्या निकालने की query
 
 SELECT COUNT(*) AS total_employees FROM employees;
+
+SQL में employees की कुल संख्या (total employees) निकालने के लिए COUNT() function का उपयोग किया जाता है।
 
 COUNT(*) → सभी rows (employees) को count करता है
 
