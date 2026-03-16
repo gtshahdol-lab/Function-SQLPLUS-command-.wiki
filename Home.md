@@ -35,5 +35,23 @@ average_salary → result column का नाम only for Display not a Table &
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/0e52fdf7-502a-4406-a3e1-f3c1c0ea8dc3" />
 
+# 3. Find the maximum salary in the company.
+
+Basic SQL Query
+
+SELECT MAX(salary) FROM employees;
+
+SQL में किसी कंपनी (टेबल) में सबसे ज्यादा सैलरी (Maximum Salary) निकालने के लिए MAX() नाम का aggregate function इस्तेमाल किया जाता है।
+
+SELECT → किस डेटा को निकालना है
+
+MAX(salary) → salary कॉलम की सबसे बड़ी वैल्यू (maximum salary) निकालता है
+
+FROM employees → employees टेबल से डेटा लिया जाएगा
+<img width="866" height="238" alt="image" src="https://github.com/user-attachments/assets/0cf2a058-e121-4a03-ac4a-9d402c3a5634" />
+
+
+
+
 
 
