@@ -50,7 +50,7 @@ MAX(salary) → salary कॉलम की सबसे बड़ी वैल�
 FROM employees → employees टेबल से डेटा लिया जाएगा
 <img width="866" height="238" alt="image" src="https://github.com/user-attachments/assets/0cf2a058-e121-4a03-ac4a-9d402c3a5634" />
 
-#4. Get the minimum salary in department 80.
+# 4. Get the minimum salary in department 80.
 
 SELECT → कौन सा डेटा निकालना है
 
