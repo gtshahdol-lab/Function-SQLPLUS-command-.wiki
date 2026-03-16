@@ -50,6 +50,20 @@ MAX(salary) → salary कॉलम की सबसे बड़ी वैल�
 FROM employees → employees टेबल से डेटा लिया जाएगा
 <img width="866" height="238" alt="image" src="https://github.com/user-attachments/assets/0cf2a058-e121-4a03-ac4a-9d402c3a5634" />
 
+#4. Get the minimum salary in department 80.
+
+SELECT → कौन सा डेटा निकालना है
+
+MIN(salary) → salary कॉलम की सबसे कम वैल्यू निकालता है
+
+FROM employees → employees टेबल से डेटा लिया जाएगा
+
+SQL Query
+
+SELECT MIN(salary) FROM employees WHERE department_id = 80;
+<img width="894" height="122" alt="image" src="https://github.com/user-attachments/assets/20638e63-8319-4424-848d-7bf3fdbd82b5" />
+
+
 
 
 
