@@ -63,6 +63,27 @@ SQL Query
 SELECT MIN(salary) FROM employees WHERE department_id = 80;
 <img width="894" height="122" alt="image" src="https://github.com/user-attachments/assets/20638e63-8319-4424-848d-7bf3fdbd82b5" />
 
+# 5. Get total salary paid by each departments.
+SQL Query:
+
+SELECT department_id, SUM(salary) AS total_salary FROM employees GROUP BY department_id;
+
+SELECT department_id
+→ यह हर department का ID दिखाता है।
+
+SUM(salary)
+→ यह उस department के सभी employees की salary को जोड़ता है (total salary)।
+
+AS total_salary
+→ यह result column का नाम “total_salary” रखता है।
+
+FROM employees
+→ यह बताता है कि data employees table से लिया जा रहा है।
+
+GROUP BY department_id
+→ यह employees को department के हिसाब से group करता है, ताकि हर department का अलग-अलग total निकल सके।
+
+<img width="1234" height="558" alt="image" src="https://github.com/user-attachments/assets/eb1957f1-dc43-4b63-b024-9adff858423d" />
 
 
 
