@@ -4,7 +4,7 @@
 
 सभी employees की कुल संख्या निकालने की query
 
-**SELECT COUNT(*) AS total_employees FROM employees;**
+SELECT COUNT(*) AS total_employees FROM employees;
 
 SQL में employees की कुल संख्या (total employees) निकालने के लिए COUNT() function का उपयोग किया जाता है।
 
@@ -21,7 +21,7 @@ total_employees → result का column नाम
 
 SQL Query
 
-**SELECT AVG(salary) AS average_salary FROM employees;**
+SELECT AVG(salary) AS average_salary FROM employees;
 
 SQL में सभी employees की average salary निकालने के लिए AVG() function का उपयोग किया जाता है।
 
@@ -39,7 +39,7 @@ average_salary → result column का नाम only for Display not a Table &
 
 Basic SQL Query
 
-**SELECT MAX(salary) FROM employees;**
+SELECT MAX(salary) FROM employees;
 
 SQL में किसी कंपनी (टेबल) में सबसे ज्यादा सैलरी (Maximum Salary) निकालने के लिए MAX() नाम का aggregate function इस्तेमाल किया जाता है।
 
@@ -60,14 +60,14 @@ FROM employees → employees टेबल से डेटा लिया ज�
 
 SQL Query
 
-**SELECT MIN(salary) FROM employees WHERE department_id = 80;**
+SELECT MIN(salary) FROM employees WHERE department_id = 80;
 
 <img width="894" height="122" alt="image" src="https://github.com/user-attachments/assets/20638e63-8319-4424-848d-7bf3fdbd82b5" />
 
 # 5. Get total salary paid by each departments.
 SQL Query:
 
-**SELECT department_id, SUM(salary) AS total_salary FROM employees GROUP BY department_id;**
+SELECT department_id, SUM(salary) AS total_salary FROM employees GROUP BY department_id;
 
 SELECT department_id
 → यह हर department का ID दिखाता है।
@@ -92,7 +92,7 @@ job title के अनुसार कितने employees हैं, यह 
 
 SQL Query:
 
-**SELECT job_id, COUNT(*) AS total_employees FROM employees GROUP BY job_id;**
+SELECT job_id, COUNT(*) AS total_employees FROM employees GROUP BY job_id;
 
 SELECT job_id
 → यह हर employee का job title (जैसे Manager, Clerk आदि) दिखाता है।
