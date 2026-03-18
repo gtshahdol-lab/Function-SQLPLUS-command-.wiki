@@ -85,6 +85,34 @@ GROUP BY department_id
 
 <img width="1234" height="558" alt="image" src="https://github.com/user-attachments/assets/eb1957f1-dc43-4b63-b024-9adff858423d" />
 
+# 6. Find number of employees per job title.
+
+job title के अनुसार कितने employees हैं, यह निकालना है। इसके लिए SQL में COUNT() और GROUP BY का इस्तेमाल करेंगे।
+
+SQL Query:
+
+SELECT job_id, COUNT(*) AS total_employees FROM employees GROUP BY job_id;
+
+SELECT job_id
+→ यह हर employee का job title (जैसे Manager, Clerk आदि) दिखाता है।
+
+COUNT(*)
+→ यह हर job title के अंदर employees की संख्या गिनता है।
+
+AS total_employees
+→ output column का नाम “total_employees” रखता है।
+
+FROM employees
+→ data employees table से लिया जा रहा है।
+
+GROUP BY job_id
+→ यह employees को job title के हिसाब से group करता है।
+
+<img width="1033" height="688" alt="image" src="https://github.com/user-attachments/assets/4e8c8392-6df8-40fb-b44a-1fb615036676" />
+
+
+
+
 
 
 
