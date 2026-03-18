@@ -111,6 +111,30 @@ GROUP BY job_id
 
 <img width="1033" height="688" alt="image" src="https://github.com/user-attachments/assets/4e8c8392-6df8-40fb-b44a-1fb615036676" />
 
+# 7. Get average salary per department.
+
+Basic SQL Query:
+
+SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department;
+
+SQL में “average salary per department” निकालने के लिए हम GROUP BY और AVG() function का उपयोग करते हैं।
+SELECT department, AVG(salary)
+
+यहाँ हम department का नाम और salary का average (औसत) निकाल रहे हैं।
+
+AVG(salary) एक aggregate function है जो सभी salaries का average देता है।
+
+🔹 2. FROM employees
+
+यह बताता है कि data employees table से लिया जा रहा है।
+
+🔹 3. GROUP BY department
+
+यह सबसे important part है।
+
+यह सभी rows को department के हिसाब से group करता है।
+
+फिर हर group के लिए अलग-अलग average calculate होता है।
 
 
 
